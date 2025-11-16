@@ -1,0 +1,5 @@
+outs:
+- md5: 711c47fb54dc3e369980106924be67ac
+  size: 79
+  hash: md5
+  path: metrics_v2.json

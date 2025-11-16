@@ -4,7 +4,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 import os
 
-version = 'v1' 
+version = 'v2' 
 
 # Load data
 print("Loading data...")
